@@ -1,0 +1,67 @@
+[
+    {
+        "id": "pc_islamic_001",
+        "caption": "আসছে শীত কাল... একটি পর্দাশীল ঋতু, অশ্লীল পোশাক থেকে নিজেকে হেফাজত করুন।",
+        "mood": "islamic",
+        "category": "Islamic",
+        "language": "bn",
+        "tags": ["islamic", "winter", "modesty", "reminder"],
+        "hashtags": ["#islamic_caption", "#bangla_status"],
+        "emoji": "❄️",
+        "imageUrl": "https://monjelmorshedsabbir.github.io/BanglaStatusAPI/photo-captions/photos/asche_sheet_kal_pordasheel_ritu.webp",
+        "author": "",
+        "featured": true
+    },
+    {
+        "id": "pc_islamic_002",
+        "caption": "যে তার রবের উপর ভরসা করে, তার জন্য তিনিই যথেষ্ট। (সূরা ত্বালাক : ০৩)",
+        "mood": "islamic",
+        "category": "Islamic",
+        "language": "bn",
+        "tags": ["islamic", "tawakkul", "faith", "quran"],
+        "hashtags": ["#islamic_caption", "#tawakkul"],
+        "emoji": "🤲",
+        "imageUrl": "https://monjelmorshedsabbir.github.io/BanglaStatusAPI/photo-captions/photos/je_tar_rober_upor_bhorsha_kore.webp",
+        "author": "",
+        "featured": true
+    },
+    {
+        "id": "pc_islamic_003",
+        "caption": "তোমরা ধৈর্য ধরো, নিশ্চয়ই আল্লাহ ধৈর্যশীলদের সাথে আছেন। (সূরা আল আনফাল: ৪৬)",
+        "mood": "islamic",
+        "category": "Islamic",
+        "language": "bn",
+        "tags": ["islamic", "patience", "sabr", "quran"],
+        "hashtags": ["#islamic_caption", "#sabr"],
+        "emoji": "🌙",
+        "imageUrl": "https://monjelmorshedsabbir.github.io/BanglaStatusAPI/photo-captions/photos/tomra_dhoirjo_dhoro_allah_sathe_achen.webp",
+        "author": "",
+        "featured": false
+    },
+    {
+        "id": "pc_islamic_004",
+        "caption": "আল্লাহর ভয়ে তুমি যা কিছু ছেড়ে দিবে, আল্লাহ তোমাকে তার চেয়ে উত্তম কিছু অবশ্যই দান করবেন।",
+        "mood": "islamic",
+        "category": "Islamic",
+        "language": "bn",
+        "tags": ["islamic", "hadith", "faith", "dua"],
+        "hashtags": ["#islamic_caption", "#bangla_status"],
+        "emoji": "✨",
+        "imageUrl": "https://monjelmorshedsabbir.github.io/BanglaStatusAPI/photo-captions/photos/allah_bhoye_ja_chere_dibe.webp",
+        "author": "হযরত মোহাম্মদ (সঃ)",
+        "featured": false
+    },
+    {
+        "id": "pc_motivational_001",
+        "caption": "জীবন যাত্রা",
+        "mood": "motivational",
+        "category": "Motivational",
+        "language": "bn",
+        "tags": ["life", "journey", "minimal", "status"],
+        "hashtags": ["#bangla_caption", "#life_journey"],
+        "emoji": "☁️",
+        "imageUrl": "https://monjelmorshedsabbir.github.io/BanglaStatusAPI/photo-captions/photos/jibon_jatra_bangla_status.webp",
+        "author": "",
+        "featured": false
+    }
+]
