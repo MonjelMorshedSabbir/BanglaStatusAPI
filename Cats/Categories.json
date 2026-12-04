@@ -1,207 +1,393 @@
 [
     {
-        "category": "অনুপ্রেরণার ক্যাপশন",
+        "explain": {
+            "category": "Category name shown in the app (Bangla). Keep it short, without the word ক্যাপশন.",
+            "fileName": "JSON file in Cats/indivisuals that holds this category's captions.",
+            "iconUrl": "Direct image link for the category icon (Google Drive uc?export=view link).",
+            "description": "Optional. Longer text about the category. Use an empty string or remove it if not needed.",
+            "subtitle": "Short line shown under the category name. Maximum 26 characters including spaces.",
+            "weekDays": "Days the category fits best. Numbers 1 to 7: 1=Sunday, 2=Monday, 3=Tuesday, 4=Wednesday, 5=Thursday, 6=Friday, 7=Saturday. Use [] for no fixed day. Any number of days can be chosen."
+        },
+        "category": "অনুপ্রেরণা",
         "fileName": "onuprerona.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1LFxFufMnHCCggOMqtTxf_3pr095Qk4Mi"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1LFxFufMnHCCggOMqtTxf_3pr095Qk4Mi",
+        "subtitle": "নতুন করে শুরু করার সাহস",
+        "weekDays": [
+            1,
+            7
+        ]
     },
     {
-        "category": "অভিমানী ক্যাপশন",
+        "category": "অভিমানী",
         "fileName": "ovimani.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1BAQAEbvXtE23LM17MgKXeFzGWDqkoBHI"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1BAQAEbvXtE23LM17MgKXeFzGWDqkoBHI",
+        "subtitle": "মান-অভিমানের কথাগুলো",
+        "weekDays": [
+            3,
+            5
+        ]
     },
     {
-        "category": "অসাধারণ ক্যাপশন",
+        "category": "অসাধারণ",
         "fileName": "oshadharon.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1NwsejDu950o0onyzUDUBRm3ji5BJUpZF"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1NwsejDu950o0onyzUDUBRm3ji5BJUpZF",
+        "subtitle": "সাধারণের বাইরে যারা",
+        "weekDays": [
+            7
+        ]
     },
     {
-        "category": "ইমোশনাল ক্যাপশন",
+        "category": "ইমোশনাল",
         "fileName": "emotional.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1Vvy-9D-onHlXJ5E4pFC54MldzfPEUVbu"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1Vvy-9D-onHlXJ5E4pFC54MldzfPEUVbu",
+        "subtitle": "মন ছুঁয়ে যাওয়া অনুভূতি",
+        "weekDays": [
+            2,
+            5
+        ]
     },
     {
-        "category": "ইসলামিক ক্যাপশন",
+        "category": "ইসলামিক",
         "fileName": "islamic.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1z1fQ5gc9hLnGE_ZwxNci5tEOpoHMfC47"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1z1fQ5gc9hLnGE_ZwxNci5tEOpoHMfC47",
+        "subtitle": "ইসলামিক বাণী ও দোয়া",
+        "weekDays": [
+            5,
+            6
+        ]
     },
     {
-        "category": "ঈদের ক্যাপশন",
+        "category": "ঈদের",
         "fileName": "eid.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1Z9xhjFKAhCITwi1DfwuW8e1AniEYvkKF"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1Z9xhjFKAhCITwi1DfwuW8e1AniEYvkKF",
+        "subtitle": "ঈদের আনন্দের শুভেচ্ছা",
+        "weekDays": []
     },
     {
-        "category": "উপদেশের ক্যাপশন",
+        "category": "উপদেশের",
         "fileName": "upodesh.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1hFfkLoQB3fKDTpKeDyY9vshL7GvwMXYh"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1hFfkLoQB3fKDTpKeDyY9vshL7GvwMXYh",
+        "subtitle": "জীবনের সুন্দর উপদেশ",
+        "weekDays": [
+            3
+        ]
     },
     {
-        "category": "একাকিত্বের ক্যাপশন",
+        "category": "একাকিত্বের",
         "fileName": "ekakitto.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1s9K6uaRSd-edFOzWWsyKLB79hsjTS1il"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1s9K6uaRSd-edFOzWWsyKLB79hsjTS1il",
+        "subtitle": "নিঃসঙ্গ মনের কথাগুলো",
+        "weekDays": [
+            4
+        ]
     },
     {
-        "category": "এটিটিউড ক্যাপশন",
+        "category": "এটিটিউড",
         "fileName": "attitude.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=12800jo4ba40Y64dkNehB7htv5oD3biZW"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=12800jo4ba40Y64dkNehB7htv5oD3biZW",
+        "subtitle": "স্টাইল আর আত্মবিশ্বাস",
+        "weekDays": [
+            6,
+            7
+        ]
     },
     {
-        "category": "ছেলেদের ক্যাপশন",
+        "category": "ছেলেদের",
         "fileName": "boys.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1ZBit8OPDjKErx0q_IIu72dOlRlGOCPKC"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1ZBit8OPDjKErx0q_IIu72dOlRlGOCPKC",
+        "subtitle": "ছেলেদের মনের কথা",
+        "weekDays": [
+            1,
+            4
+        ]
     },
     {
-        "category": "জন্মদিনের ক্যাপশন",
+        "category": "জন্মদিনের",
         "fileName": "jonmodin.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1ZpqOeGMux6139n3LpY7IkKkwfKkPLKgu"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1ZpqOeGMux6139n3LpY7IkKkwfKkPLKgu",
+        "subtitle": "জন্মদিনের শুভেচ্ছা বার্তা",
+        "weekDays": []
     },
     {
-        "category": "দুঃখ-কষ্টের ক্যাপশন",
+        "category": "দুঃখ-কষ্ট",
         "fileName": "dukkhoKosto.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=17xojJ-tihwm9ozs5WFcZhJqnkY0tzhTR"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=17xojJ-tihwm9ozs5WFcZhJqnkY0tzhTR",
+        "subtitle": "বেদনার কথাগুলো",
+        "weekDays": [
+            2
+        ]
     },
     {
-        "category": "নারীর ক্যাপশন",
+        "category": "নারীর",
         "fileName": "nari.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1R-prQo9g_WZj0csgxo8cdJFfdPHBfaip"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1R-prQo9g_WZj0csgxo8cdJFfdPHBfaip",
+        "subtitle": "নারী শক্তির বার্তা",
+        "weekDays": [
+            3
+        ]
     },
     {
-        "category": "নিজেকে নিয়ে ক্যাপশন",
+        "category": "নিজেকে নিয়ে",
         "fileName": "nijekeNiye.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1OGTkrGI4SRUsGf7E78N1rnfa7a1zSNMO"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1OGTkrGI4SRUsGf7E78N1rnfa7a1zSNMO",
+        "subtitle": "নিজের ভাবনার কথা",
+        "weekDays": [
+            1,
+            6
+        ]
     },
     {
-        "category": "পরিবারের ক্যাপশন",
+        "category": "পরিবারের",
         "fileName": "poribar.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1xacxWf_KEwQ9xgi9kaQ1ETWkVT3VwBii"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1xacxWf_KEwQ9xgi9kaQ1ETWkVT3VwBii",
+        "subtitle": "পরিবারের ভালোবাসা",
+        "weekDays": [
+            6
+        ]
     },
     {
-        "category": "পরিশ্রমের ক্যাপশন",
+        "category": "পরিশ্রমের",
         "fileName": "porisrom.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1XoS1CAvKk6DHPIP34_v8LAqJZOycZD94"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1XoS1CAvKk6DHPIP34_v8LAqJZOycZD94",
+        "subtitle": "কষ্টের ফল মিষ্টি হয়",
+        "weekDays": [
+            1,
+            2,
+            3
+        ]
     },
     {
-        "category": "ফেসবুক ক্যাপশন",
+        "category": "ফেসবুক",
         "fileName": "facebook.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=10uSJxVcEkti-VEvrFsVIxFYtkAJVhv7r"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=10uSJxVcEkti-VEvrFsVIxFYtkAJVhv7r",
+        "subtitle": "ফেসবুকের সেরা স্ট্যাটাস",
+        "weekDays": [
+            1,
+            3,
+            5
+        ]
     },
     {
-        "category": "বড় ক্যাপশন",
+        "category": "বড় কথা",
         "fileName": "big.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=15E4UeUysS92F-WztPQJK5TmmdF8c4kU3"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=15E4UeUysS92F-WztPQJK5TmmdF8c4kU3",
+        "subtitle": "বড় ভাবনার বড় কথা",
+        "weekDays": [
+            2
+        ]
     },
     {
-        "category": "বন্ধুর ক্যাপশন",
+        "category": "বন্ধুর",
         "fileName": "bondhu.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1bAT53IH464E547W9Du4hkSRDgkeyz5vu"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1bAT53IH464E547W9Du4hkSRDgkeyz5vu",
+        "subtitle": "বন্ধুত্বের মিষ্টি কথা",
+        "weekDays": [
+            7
+        ]
     },
     {
-        "category": "বয়ফ্রেন্ডের ক্যাপশন",
+        "category": "বয়ফ্রেন্ডের",
         "fileName": "boyfriend.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1_vjmq61jx_qQvw7COs5G4tkUc1PkHI8A"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1_vjmq61jx_qQvw7COs5G4tkUc1PkHI8A",
+        "subtitle": "প্রিয় মানুষের জন্য",
+        "weekDays": [
+            4
+        ]
     },
     {
-        "category": "বিশ্বাসের ক্যাপশন",
+        "category": "বিশ্বাসের",
         "fileName": "bissash.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=16ROpYohxt-bqQL_Zlq-U5ez2k1uTAjLi"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=16ROpYohxt-bqQL_Zlq-U5ez2k1uTAjLi",
+        "subtitle": "বিশ্বাসই বড় সম্পদ",
+        "weekDays": [
+            3
+        ]
     },
     {
-        "category": "ব্যর্থতার ক্যাপশন",
+        "category": "ব্যর্থতার",
         "fileName": "bertho.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1oqLoj9gRYnx30cX1uYlxh_cksvFDgsED"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1oqLoj9gRYnx30cX1uYlxh_cksvFDgsED",
+        "subtitle": "হার মানা যায় না",
+        "weekDays": [
+            2
+        ]
     },
     {
-        "category": "ব্রেকআপের ক্যাপশন",
+        "category": "ব্রেকআপের",
         "fileName": "breakup.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1qCTNaiquzXcCts_gqpI4GxXc7IyAMfUJ"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1qCTNaiquzXcCts_gqpI4GxXc7IyAMfUJ",
+        "subtitle": "ভাঙা সম্পর্কের ব্যথা",
+        "weekDays": [
+            2,
+            4
+        ]
     },
     {
-        "category": "ভালোবাসার ক্যাপশন",
+        "category": "ভালোবাসার",
         "fileName": "valobasa.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1U-VIFEdXQmEh_rp_3MW7ZaIde6dtkrHL"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1U-VIFEdXQmEh_rp_3MW7ZaIde6dtkrHL",
+        "description": "ভালোবাসা আর রোমান্টিক মুহূর্তের কথা",
+        "subtitle": "রোমান্টিক মুহূর্তের জন্য",
+        "weekDays": [
+            2,
+            4,
+            6
+        ]
     },
     {
-        "category": "ভ্রমণের ক্যাপশন",
+        "category": "ভ্রমণের",
         "fileName": "vromon.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1j_lhACwfEdS19jcNZHQiPJKhSpmwMjje"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1j_lhACwfEdS19jcNZHQiPJKhSpmwMjje",
+        "subtitle": "ঘুরে বেড়ানোর আনন্দ",
+        "weekDays": [
+            7
+        ]
     },
     {
-        "category": "মায়ের ক্যাপশন",
+        "category": "মায়ের",
         "fileName": "ma.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1D6-iZsdkhmXmPLFTlV6sSbIDKAOhDNHJ"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1D6-iZsdkhmXmPLFTlV6sSbIDKAOhDNHJ",
+        "subtitle": "মায়ের ভালোবাসার কথা",
+        "weekDays": []
     },
     {
-        "category": "মৃত্যুর ক্যাপশন",
+        "category": "মৃত্যুর",
         "fileName": "mrittu.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=15wQNx4ho65vCDEM4Py5bJrEdc9kC61jA"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=15wQNx4ho65vCDEM4Py5bJrEdc9kC61jA",
+        "subtitle": "জীবনের শেষ সত্যি",
+        "weekDays": [
+            2
+        ]
     },
     {
-        "category": "মেয়েদের ক্যাপশন",
+        "category": "মেয়েদের",
         "fileName": "girls.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1DuaIHNqanV3Cad_kqnxIP5KAey_szBWs"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1DuaIHNqanV3Cad_kqnxIP5KAey_szBWs",
+        "subtitle": "মেয়েদের মনের কথা",
+        "weekDays": [
+            1
+        ]
     },
     {
-        "category": "রাগি ক্যাপশন",
+        "category": "রাগি",
         "fileName": "ragi.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1Hn-6nNugxGk4nGcKViS7uEWESKqqhtls"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1Hn-6nNugxGk4nGcKViS7uEWESKqqhtls",
+        "subtitle": "রাগের ঝড় আর কথা",
+        "weekDays": [
+            6
+        ]
     },
     {
-        "category": "রোমান্টিক ক্যাপশন",
+        "category": "রোমান্টিক",
         "fileName": "romantic.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=12UoP9LDsOz-0xWko2sGcPbxL7Kbyqso9"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=12UoP9LDsOz-0xWko2sGcPbxL7Kbyqso9",
+        "subtitle": "ভালোলাগার রোমান্টিক কথা",
+        "weekDays": [
+            6,
+            7
+        ]
     },
     {
         "category": "শিক্ষামূলক উক্তি",
         "fileName": "shikkhamulokUkti.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1Wn8uR_WQU5Ttz9dkXidPDug2b6IjGhn5"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1Wn8uR_WQU5Ttz9dkXidPDug2b6IjGhn5",
+        "subtitle": "জ্ঞানী মানুষের উক্তি",
+        "weekDays": [
+            3
+        ]
     },
     {
-        "category": "শিক্ষামূলক ক্যাপশন",
+        "category": "শিক্ষামূলক",
         "fileName": "shikkhamulokStatus.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1DXGemFMepCa2MTkzv--yapNmGNGE2ORi"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1DXGemFMepCa2MTkzv--yapNmGNGE2ORi",
+        "subtitle": "জীবন গড়ার শিক্ষামূলক কথা",
+        "weekDays": [
+            3,
+            5
+        ]
     },
     {
-        "category": "সাফল্যের ক্যাপশন",
+        "category": "সাফল্যের",
         "fileName": "safollo.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1XOERYT7gdaKsXapK5BEwAECHUoZ-_9tB"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1XOERYT7gdaKsXapK5BEwAECHUoZ-_9tB",
+        "subtitle": "সফলতার পথে এগিয়ে চলো",
+        "weekDays": [
+            1
+        ]
     },
     {
-        "category": "সিংঙ্গেল ক্যাপশন",
+        "category": "সিঙ্গেল",
         "fileName": "singleCaption.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1CDi9Za8y26lrRP3KxE5JQZm3_9rsyOAo"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1CDi9Za8y26lrRP3KxE5JQZm3_9rsyOAo",
+        "subtitle": "একা থাকার মজার কথা",
+        "weekDays": [
+            2,
+            4
+        ]
     },
     {
-        "category": "সুন্দর প্রাকৃতিক ক্যাপশন",
+        "category": "সুন্দর প্রাকৃতিক",
         "fileName": "beautifulNature.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1Jhkgs7tXzdiqrxfoPX0P8OCcbcuFGCZm"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1Jhkgs7tXzdiqrxfoPX0P8OCcbcuFGCZm",
+        "subtitle": "প্রকৃতির সৌন্দর্যের বর্ণনা",
+        "weekDays": [
+            7
+        ]
     },
     {
-        "category": "সেরা জীবনের ক্যাপশন",
+        "category": "সেরা জীবন",
         "fileName": "bestLife.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1q8nqlbmGq_bmYjiwjRFdwzpbbtrtCBIN"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1q8nqlbmGq_bmYjiwjRFdwzpbbtrtCBIN",
+        "subtitle": "জীবনের সেরা উক্তি",
+        "weekDays": [
+            1
+        ]
     },
     {
-        "category": "স্কুল জীবনের ক্যাপশন",
+        "category": "স্কুল জীবনের",
         "fileName": "schoolLife.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1xXOqvsBWchPWQPXARwjyhvZpOU-5jKMF"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1xXOqvsBWchPWQPXARwjyhvZpOU-5jKMF",
+        "subtitle": "স্কুল জীবনের সোনালি স্মৃতি",
+        "weekDays": [
+            6,
+            7
+        ]
     },
     {
-        "category": "স্টাইলিশ ফেসবুক ক্যাপশন",
+        "category": "স্টাইলিশ ফেসবুক",
         "fileName": "stylishFB.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1OYxg9Y41hOAp79n4k4boAsz58WX8K1kL"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1OYxg9Y41hOAp79n4k4boAsz58WX8K1kL",
+        "subtitle": "স্টাইলিশ লেখা ফেসবুকে",
+        "weekDays": [
+            1,
+            3,
+            5
+        ]
     },
     {
-        "category": "স্বপ্নের ক্যাপশন",
+        "category": "স্বপ্নের",
         "fileName": "shopno.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1e5VuMRJKhUbAtFnEJdffQva6jUAs8KBE"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1e5VuMRJKhUbAtFnEJdffQva6jUAs8KBE",
+        "subtitle": "স্বপ্ন পূরণের অনুপ্রেরণা",
+        "weekDays": [
+            1
+        ]
     },
     {
-        "category": "হাসির ক্যাপশন",
+        "category": "হাসির",
         "fileName": "hasir.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1KaZtxWujzORCnfWlu4QbCc_YsChgihiU"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1KaZtxWujzORCnfWlu4QbCc_YsChgihiU",
+        "subtitle": "হাসির ঝলমলে মুহূর্ত",
+        "weekDays": [
+            5,
+            6
+        ]
     },
     {
-        "category": "হোয়াটসঅ্যাপ ক্যাপশন",
+        "category": "হোয়াটসঅ্যাপ",
         "fileName": "whatsApp.json",
-        "iconUrl": "https://drive.google.com/uc?export=view&id=1_N0Fz98TXz42kwzNP1s1EotFZGxM8GuC"
+        "iconUrl": "https://drive.google.com/uc?export=view&id=1_N0Fz98TXz42kwzNP1s1EotFZGxM8GuC",
+        "subtitle": "হোয়াটসঅ্যাপ স্ট্যাটাস",
+        "weekDays": []
     }
 ]
