@@ -4,13 +4,14 @@
             "category": "Category name shown in the app (Bangla). Keep it short, without the word ক্যাপশন.",
             "fileName": "JSON file in Cats/indivisuals that holds this category's captions.",
             "iconUrl": "Direct image link for the category icon (Google Drive uc?export=view link).",
-            "description": "Optional. Longer text about the category. Use an empty string or remove it if not needed.",
+            "description": "Same as subtitle. Copied from subtitle for each category. Shown as the longer text under the category.",
             "subtitle": "Short line shown under the category name. Maximum 26 characters including spaces.",
             "weekDays": "Days the category fits best. Numbers 1 to 7: 1=Sunday, 2=Monday, 3=Tuesday, 4=Wednesday, 5=Thursday, 6=Friday, 7=Saturday. Use [] for no fixed day. Any number of days can be chosen."
         },
         "category": "অনুপ্রেরণা",
         "fileName": "onuprerona.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1LFxFufMnHCCggOMqtTxf_3pr095Qk4Mi",
+        "description": "নতুন করে শুরু করার সাহস",
         "subtitle": "নতুন করে শুরু করার সাহস",
         "weekDays": [
             1,
@@ -21,6 +22,7 @@
         "category": "অভিমানী",
         "fileName": "ovimani.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1BAQAEbvXtE23LM17MgKXeFzGWDqkoBHI",
+        "description": "মান-অভিমানের কথাগুলো",
         "subtitle": "মান-অভিমানের কথাগুলো",
         "weekDays": [
             3,
@@ -31,6 +33,7 @@
         "category": "অসাধারণ",
         "fileName": "oshadharon.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1NwsejDu950o0onyzUDUBRm3ji5BJUpZF",
+        "description": "সাধারণের বাইরে যারা",
         "subtitle": "সাধারণের বাইরে যারা",
         "weekDays": [
             7
@@ -40,6 +43,7 @@
         "category": "ইমোশনাল",
         "fileName": "emotional.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1Vvy-9D-onHlXJ5E4pFC54MldzfPEUVbu",
+        "description": "মন ছুঁয়ে যাওয়া অনুভূতি",
         "subtitle": "মন ছুঁয়ে যাওয়া অনুভূতি",
         "weekDays": [
             2,
@@ -50,6 +54,7 @@
         "category": "ইসলামিক",
         "fileName": "islamic.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1z1fQ5gc9hLnGE_ZwxNci5tEOpoHMfC47",
+        "description": "ইসলামিক বাণী ও দোয়া",
         "subtitle": "ইসলামিক বাণী ও দোয়া",
         "weekDays": [
             5,
@@ -60,6 +65,7 @@
         "category": "ঈদের",
         "fileName": "eid.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1Z9xhjFKAhCITwi1DfwuW8e1AniEYvkKF",
+        "description": "ঈদের আনন্দের শুভেচ্ছা",
         "subtitle": "ঈদের আনন্দের শুভেচ্ছা",
         "weekDays": []
     },
@@ -67,6 +73,7 @@
         "category": "উপদেশের",
         "fileName": "upodesh.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1hFfkLoQB3fKDTpKeDyY9vshL7GvwMXYh",
+        "description": "জীবনের সুন্দর উপদেশ",
         "subtitle": "জীবনের সুন্দর উপদেশ",
         "weekDays": [
             3
@@ -76,6 +83,7 @@
         "category": "একাকিত্বের",
         "fileName": "ekakitto.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1s9K6uaRSd-edFOzWWsyKLB79hsjTS1il",
+        "description": "নিঃসঙ্গ মনের কথাগুলো",
         "subtitle": "নিঃসঙ্গ মনের কথাগুলো",
         "weekDays": [
             4
@@ -85,6 +93,7 @@
         "category": "এটিটিউড",
         "fileName": "attitude.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=12800jo4ba40Y64dkNehB7htv5oD3biZW",
+        "description": "স্টাইল আর আত্মবিশ্বাস",
         "subtitle": "স্টাইল আর আত্মবিশ্বাস",
         "weekDays": [
             6,
@@ -95,6 +104,7 @@
         "category": "ছেলেদের",
         "fileName": "boys.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1ZBit8OPDjKErx0q_IIu72dOlRlGOCPKC",
+        "description": "ছেলেদের মনের কথা",
         "subtitle": "ছেলেদের মনের কথা",
         "weekDays": [
             1,
@@ -105,6 +115,7 @@
         "category": "জন্মদিনের",
         "fileName": "jonmodin.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1ZpqOeGMux6139n3LpY7IkKkwfKkPLKgu",
+        "description": "জন্মদিনের শুভেচ্ছা বার্তা",
         "subtitle": "জন্মদিনের শুভেচ্ছা বার্তা",
         "weekDays": []
     },
@@ -112,6 +123,7 @@
         "category": "দুঃখ-কষ্ট",
         "fileName": "dukkhoKosto.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=17xojJ-tihwm9ozs5WFcZhJqnkY0tzhTR",
+        "description": "বেদনার কথাগুলো",
         "subtitle": "বেদনার কথাগুলো",
         "weekDays": [
             2
@@ -121,6 +133,7 @@
         "category": "নারীর",
         "fileName": "nari.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1R-prQo9g_WZj0csgxo8cdJFfdPHBfaip",
+        "description": "নারী শক্তির বার্তা",
         "subtitle": "নারী শক্তির বার্তা",
         "weekDays": [
             3
@@ -130,6 +143,7 @@
         "category": "নিজেকে নিয়ে",
         "fileName": "nijekeNiye.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1OGTkrGI4SRUsGf7E78N1rnfa7a1zSNMO",
+        "description": "নিজের ভাবনার কথা",
         "subtitle": "নিজের ভাবনার কথা",
         "weekDays": [
             1,
@@ -140,6 +154,7 @@
         "category": "পরিবারের",
         "fileName": "poribar.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1xacxWf_KEwQ9xgi9kaQ1ETWkVT3VwBii",
+        "description": "পরিবারের ভালোবাসা",
         "subtitle": "পরিবারের ভালোবাসা",
         "weekDays": [
             6
@@ -149,6 +164,7 @@
         "category": "পরিশ্রমের",
         "fileName": "porisrom.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1XoS1CAvKk6DHPIP34_v8LAqJZOycZD94",
+        "description": "কষ্টের ফল মিষ্টি হয়",
         "subtitle": "কষ্টের ফল মিষ্টি হয়",
         "weekDays": [
             1,
@@ -160,6 +176,7 @@
         "category": "ফেসবুক",
         "fileName": "facebook.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=10uSJxVcEkti-VEvrFsVIxFYtkAJVhv7r",
+        "description": "ফেসবুকের সেরা স্ট্যাটাস",
         "subtitle": "ফেসবুকের সেরা স্ট্যাটাস",
         "weekDays": [
             1,
@@ -171,6 +188,7 @@
         "category": "বড় কথা",
         "fileName": "big.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=15E4UeUysS92F-WztPQJK5TmmdF8c4kU3",
+        "description": "বড় ভাবনার বড় কথা",
         "subtitle": "বড় ভাবনার বড় কথা",
         "weekDays": [
             2
@@ -180,6 +198,7 @@
         "category": "বন্ধুর",
         "fileName": "bondhu.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1bAT53IH464E547W9Du4hkSRDgkeyz5vu",
+        "description": "বন্ধুত্বের মিষ্টি কথা",
         "subtitle": "বন্ধুত্বের মিষ্টি কথা",
         "weekDays": [
             7
@@ -189,6 +208,7 @@
         "category": "বয়ফ্রেন্ডের",
         "fileName": "boyfriend.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1_vjmq61jx_qQvw7COs5G4tkUc1PkHI8A",
+        "description": "প্রিয় মানুষের জন্য",
         "subtitle": "প্রিয় মানুষের জন্য",
         "weekDays": [
             4
@@ -198,6 +218,7 @@
         "category": "বিশ্বাসের",
         "fileName": "bissash.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=16ROpYohxt-bqQL_Zlq-U5ez2k1uTAjLi",
+        "description": "বিশ্বাসই বড় সম্পদ",
         "subtitle": "বিশ্বাসই বড় সম্পদ",
         "weekDays": [
             3
@@ -207,6 +228,7 @@
         "category": "ব্যর্থতার",
         "fileName": "bertho.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1oqLoj9gRYnx30cX1uYlxh_cksvFDgsED",
+        "description": "হার মানা যায় না",
         "subtitle": "হার মানা যায় না",
         "weekDays": [
             2
@@ -216,6 +238,7 @@
         "category": "ব্রেকআপের",
         "fileName": "breakup.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1qCTNaiquzXcCts_gqpI4GxXc7IyAMfUJ",
+        "description": "ভাঙা সম্পর্কের ব্যথা",
         "subtitle": "ভাঙা সম্পর্কের ব্যথা",
         "weekDays": [
             2,
@@ -226,7 +249,7 @@
         "category": "ভালোবাসার",
         "fileName": "valobasa.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1U-VIFEdXQmEh_rp_3MW7ZaIde6dtkrHL",
-        "description": "ভালোবাসা আর রোমান্টিক মুহূর্তের কথা",
+        "description": "রোমান্টিক মুহূর্তের জন্য",
         "subtitle": "রোমান্টিক মুহূর্তের জন্য",
         "weekDays": [
             2,
@@ -238,6 +261,7 @@
         "category": "ভ্রমণের",
         "fileName": "vromon.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1j_lhACwfEdS19jcNZHQiPJKhSpmwMjje",
+        "description": "ঘুরে বেড়ানোর আনন্দ",
         "subtitle": "ঘুরে বেড়ানোর আনন্দ",
         "weekDays": [
             7
@@ -247,6 +271,7 @@
         "category": "মায়ের",
         "fileName": "ma.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1D6-iZsdkhmXmPLFTlV6sSbIDKAOhDNHJ",
+        "description": "মায়ের ভালোবাসার কথা",
         "subtitle": "মায়ের ভালোবাসার কথা",
         "weekDays": []
     },
@@ -254,6 +279,7 @@
         "category": "মৃত্যুর",
         "fileName": "mrittu.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=15wQNx4ho65vCDEM4Py5bJrEdc9kC61jA",
+        "description": "জীবনের শেষ সত্যি",
         "subtitle": "জীবনের শেষ সত্যি",
         "weekDays": [
             2
@@ -263,6 +289,7 @@
         "category": "মেয়েদের",
         "fileName": "girls.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1DuaIHNqanV3Cad_kqnxIP5KAey_szBWs",
+        "description": "মেয়েদের মনের কথা",
         "subtitle": "মেয়েদের মনের কথা",
         "weekDays": [
             1
@@ -272,6 +299,7 @@
         "category": "রাগি",
         "fileName": "ragi.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1Hn-6nNugxGk4nGcKViS7uEWESKqqhtls",
+        "description": "রাগের ঝড় আর কথা",
         "subtitle": "রাগের ঝড় আর কথা",
         "weekDays": [
             6
@@ -281,6 +309,7 @@
         "category": "রোমান্টিক",
         "fileName": "romantic.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=12UoP9LDsOz-0xWko2sGcPbxL7Kbyqso9",
+        "description": "ভালোলাগার রোমান্টিক কথা",
         "subtitle": "ভালোলাগার রোমান্টিক কথা",
         "weekDays": [
             6,
@@ -291,6 +320,7 @@
         "category": "শিক্ষামূলক উক্তি",
         "fileName": "shikkhamulokUkti.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1Wn8uR_WQU5Ttz9dkXidPDug2b6IjGhn5",
+        "description": "জ্ঞানী মানুষের উক্তি",
         "subtitle": "জ্ঞানী মানুষের উক্তি",
         "weekDays": [
             3
@@ -300,6 +330,7 @@
         "category": "শিক্ষামূলক",
         "fileName": "shikkhamulokStatus.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1DXGemFMepCa2MTkzv--yapNmGNGE2ORi",
+        "description": "জীবন গড়ার শিক্ষামূলক কথা",
         "subtitle": "জীবন গড়ার শিক্ষামূলক কথা",
         "weekDays": [
             3,
@@ -310,6 +341,7 @@
         "category": "সাফল্যের",
         "fileName": "safollo.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1XOERYT7gdaKsXapK5BEwAECHUoZ-_9tB",
+        "description": "সফলতার পথে এগিয়ে চলো",
         "subtitle": "সফলতার পথে এগিয়ে চলো",
         "weekDays": [
             1
@@ -319,6 +351,7 @@
         "category": "সিঙ্গেল",
         "fileName": "singleCaption.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1CDi9Za8y26lrRP3KxE5JQZm3_9rsyOAo",
+        "description": "একা থাকার মজার কথা",
         "subtitle": "একা থাকার মজার কথা",
         "weekDays": [
             2,
@@ -329,6 +362,7 @@
         "category": "সুন্দর প্রাকৃতিক",
         "fileName": "beautifulNature.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1Jhkgs7tXzdiqrxfoPX0P8OCcbcuFGCZm",
+        "description": "প্রকৃতির সৌন্দর্যের বর্ণনা",
         "subtitle": "প্রকৃতির সৌন্দর্যের বর্ণনা",
         "weekDays": [
             7
@@ -338,6 +372,7 @@
         "category": "সেরা জীবন",
         "fileName": "bestLife.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1q8nqlbmGq_bmYjiwjRFdwzpbbtrtCBIN",
+        "description": "জীবনের সেরা উক্তি",
         "subtitle": "জীবনের সেরা উক্তি",
         "weekDays": [
             1
@@ -347,6 +382,7 @@
         "category": "স্কুল জীবনের",
         "fileName": "schoolLife.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1xXOqvsBWchPWQPXARwjyhvZpOU-5jKMF",
+        "description": "স্কুল জীবনের সোনালি স্মৃতি",
         "subtitle": "স্কুল জীবনের সোনালি স্মৃতি",
         "weekDays": [
             6,
@@ -357,6 +393,7 @@
         "category": "স্টাইলিশ ফেসবুক",
         "fileName": "stylishFB.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1OYxg9Y41hOAp79n4k4boAsz58WX8K1kL",
+        "description": "স্টাইলিশ লেখা ফেসবুকে",
         "subtitle": "স্টাইলিশ লেখা ফেসবুকে",
         "weekDays": [
             1,
@@ -368,6 +405,7 @@
         "category": "স্বপ্নের",
         "fileName": "shopno.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1e5VuMRJKhUbAtFnEJdffQva6jUAs8KBE",
+        "description": "স্বপ্ন পূরণের অনুপ্রেরণা",
         "subtitle": "স্বপ্ন পূরণের অনুপ্রেরণা",
         "weekDays": [
             1
@@ -377,6 +415,7 @@
         "category": "হাসির",
         "fileName": "hasir.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1KaZtxWujzORCnfWlu4QbCc_YsChgihiU",
+        "description": "হাসির ঝলমলে মুহূর্ত",
         "subtitle": "হাসির ঝলমলে মুহূর্ত",
         "weekDays": [
             5,
@@ -387,6 +426,7 @@
         "category": "হোয়াটসঅ্যাপ",
         "fileName": "whatsApp.json",
         "iconUrl": "https://drive.google.com/uc?export=view&id=1_N0Fz98TXz42kwzNP1s1EotFZGxM8GuC",
+        "description": "হোয়াটসঅ্যাপ স্ট্যাটাস",
         "subtitle": "হোয়াটসঅ্যাপ স্ট্যাটাস",
         "weekDays": []
     }
